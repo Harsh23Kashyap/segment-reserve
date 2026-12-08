@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "context": 91,
+  "policy": "axis-minimax",
+  "token": 100,
+  "full_saved_window_result_and_sources_match": true,
+  "all_hash_identifiers_checked": true,
+  "csv_rows": 3,
+  "all_11_csv_fields_checked": true,
+  "files": [
+    {
+      "name": "segment-reserve-91-axis-minimax-token-100.json",
+      "bytes": 294168,
+      "sha256": "b78bffd4d4905798297206a61eed455203e579ce9fa246ad946f8e61c847fc96"
+    },
+    {
+      "name": "segment-reserve-filtered.csv",
+      "bytes": 330,
+      "sha256": "dfbd3135ba44c4eff38e8fcf2b6bb4cd55001d47e6f417f7b65bcae4ec21f1a6"
+    }
+  ]
+}

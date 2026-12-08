@@ -1,0 +1,90 @@
+{
+  "at": "2026-12-08T09:05:30.299903+00:00",
+  "paper": {
+    "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/tarale26a/tarale26a.pdf",
+    "sha256": "8787feca5249a2d268ebb5aaff0852f14a72a60f7998ac02c6018e9ffe08c6c0",
+    "pages": 23,
+    "text_lines": 1254,
+    "all_text_read": true,
+    "all_pages_rendered_and_inspected": true,
+    "text_ranges": [
+      [
+        1,
+        150
+      ],
+      [
+        151,
+        300
+      ],
+      [
+        301,
+        580
+      ],
+      [
+        581,
+        850
+      ],
+      [
+        851,
+        1100
+      ],
+      [
+        1101,
+        1254
+      ]
+    ],
+    "figures": "1\u201318",
+    "tables": "1\u20136",
+    "appendices": "A\u2013H",
+    "full_size_pages": [
+      4,
+      18,
+      20
+    ]
+  },
+  "upstream": {
+    "commit": "41979e6c36decbd794e8e79550d98796efc47bdc",
+    "license": "MIT",
+    "full_files_read": [
+      {
+        "file": "README.md",
+        "sha256": "9b44987ff34eed1eb939295d71f1b585d3dcb7332ad6dcdd7a3db56047f8e76a"
+      },
+      {
+        "file": "LICENSE",
+        "sha256": "901eb7ffa966ba195806b5ea2cf45469fb4953a9c4ef6cdddb9d00f4e96da310"
+      },
+      {
+        "file": "requirements.txt",
+        "sha256": "6de874038380fe398b8ced8e01937600fd863704519f36e7a5858ad7dc76b80d"
+      },
+      {
+        "file": "checkpoints/README.md",
+        "sha256": "d653789fd9a4f96db86b32352b15b2b1affa37f55f298dcfbd622e82c69249da"
+      },
+      {
+        "file": "biopm/preprocessing.py",
+        "sha256": "9f7c6b8b7f0550a5d30a7b1038a9c565bbd3a264913acc8fd6c6d233525d729d"
+      },
+      {
+        "file": "scripts/preprocess_mhealth.py",
+        "sha256": "060490777f1ff733b1c85df1f8c24bb08718abf0cd88a49e72d33754a2990778"
+      },
+      {
+        "file": "biopm/data.py",
+        "sha256": "a275ad8a17f731c724db5464370a66f6181e25e4345f8d7ea73f353d5b971806"
+      },
+      {
+        "file": "biopm/features.py",
+        "sha256": "da5ed60c8eb4d8e550294333c66ca33804c7b9722e0380ecce211ffb4aadcdc5"
+      },
+      {
+        "file": "biopm/__init__.py",
+        "sha256": "a01ad18c027b15cbad1c12735dba7304611c34ed6e9f6a2305418072ae015306"
+      }
+    ],
+    "partial_model_read": "TimeSeriesTransformer definition/forward198\u2013262, plus targeted search; rest not fully read",
+    "checkpoints": "Three acquired by clone; never loaded or executed; exclude from public derivative"
+  },
+  "coverage_boundary": "Only first18000characters of47391labpublicationlistread; alternatearxivPDFunread; no fullmodel/pretrainingreadclaim"
+}

@@ -1,0 +1,159 @@
+{
+  "passed": true,
+  "hand_groups": [
+    {
+      "name": "empty",
+      "expected_radius": 0,
+      "selected": [],
+      "exhaustive_center_subsets_checked": true
+    },
+    {
+      "name": "single-axis",
+      "expected_radius": 10,
+      "selected": [
+        2
+      ],
+      "exhaustive_center_subsets_checked": true
+    },
+    {
+      "name": "three-axis",
+      "expected_radius": 20,
+      "selected": [
+        2,
+        4,
+        6
+      ],
+      "exhaustive_center_subsets_checked": true
+    },
+    {
+      "name": "underbudget",
+      "expected_radius": 0,
+      "selected": [
+        1,
+        2,
+        3
+      ],
+      "exhaustive_center_subsets_checked": true
+    },
+    {
+      "name": "asymmetric",
+      "expected_radius": 4,
+      "selected": [
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "exhaustive_center_subsets_checked": true
+    },
+    {
+      "name": "duplicate-coordinates",
+      "expected_radius": 0,
+      "selected": [
+        2,
+        3
+      ],
+      "exhaustive_center_subsets_checked": true
+    },
+    {
+      "name": "endpoints",
+      "expected_radius": 20,
+      "selected": [
+        1,
+        2
+      ],
+      "exhaustive_center_subsets_checked": true
+    }
+  ],
+  "invalid_contexts": [
+    {
+      "field": "id",
+      "value": 0
+    },
+    {
+      "field": "id",
+      "value": true
+    },
+    {
+      "field": "window",
+      "value": 0
+    },
+    {
+      "field": "window",
+      "value": 1.5
+    },
+    {
+      "field": "permutation",
+      "value": [
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "field": "permutation",
+      "value": [
+        false,
+        1,
+        2
+      ]
+    },
+    {
+      "field": "permutation",
+      "value": [
+        0,
+        1
+      ]
+    },
+    {
+      "field": "budget",
+      "value": 191
+    },
+    {
+      "field": "budget",
+      "value": 192.0
+    }
+  ],
+  "planted_corruptions": [
+    {
+      "name": "duplicate-selection",
+      "rejected_after_recomputing_file_hashes": true
+    },
+    {
+      "name": "radius",
+      "rejected_after_recomputing_file_hashes": true
+    },
+    {
+      "name": "token-coordinate",
+      "rejected_after_recomputing_file_hashes": true
+    },
+    {
+      "name": "token-waveform",
+      "rejected_after_recomputing_file_hashes": true
+    },
+    {
+      "name": "certificate-core",
+      "rejected_after_recomputing_file_hashes": true
+    },
+    {
+      "name": "certificate-radius",
+      "rejected_after_recomputing_file_hashes": true
+    },
+    {
+      "name": "native-physical-mapping",
+      "rejected_after_recomputing_file_hashes": true
+    },
+    {
+      "name": "aggregate",
+      "rejected_after_recomputing_file_hashes": true
+    },
+    {
+      "name": "stratum",
+      "rejected_after_recomputing_file_hashes": true
+    }
+  ],
+  "originals_preserved": true,
+  "seconds": 17.897926916994038,
+  "scope": "Independent DP compared against exhaustive subsets on seven hand cases; nine invalid contexts and nine internally corrupted saved result sets rejected, with file hashes recomputed"
+}

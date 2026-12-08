@@ -1,0 +1,31 @@
+{
+  "pairs": [
+    {
+      "foreground": "#18384d",
+      "background": "#f1f5f6",
+      "ratio": 11.177307587394921
+    },
+    {
+      "foreground": "#4d6371",
+      "background": "#f1f5f6",
+      "ratio": 5.73026477433036
+    },
+    {
+      "foreground": "#9d371f",
+      "background": "#f1f5f6",
+      "ratio": 6.3775472523345735
+    },
+    {
+      "foreground": "#205e80",
+      "background": "#ffffff",
+      "ratio": 7.060724032069621
+    },
+    {
+      "foreground": "#647782",
+      "background": "#ffffff",
+      "ratio": 4.663623384082161
+    }
+  ],
+  "minimum": 4.663623384082161,
+  "scope": "Authored palette pairs only; retained SVG/clipped table axe incompletes are not an exhaustive non-text contrast audit"
+}

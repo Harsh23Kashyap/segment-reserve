@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "contexts": 1536,
+  "windows": 256,
+  "tokens": 41184,
+  "selected_token_receipts": 932568,
+  "independent_DP_optimality_certificates": 256,
+  "all_radii_memberships_strata_and_aggregates_checked": true,
+  "seconds": 4.126526499996544,
+  "scope": "Saved integer endpoints and all selection policies checked; native extraction replay is separate; core optimality checked by independent interval DP, not scorer import"
+}

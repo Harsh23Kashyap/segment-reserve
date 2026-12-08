@@ -1,0 +1,7 @@
+# Segment Reserve design
+
+Purpose: inspect what a fixed movement-token budget keeps or discards on each physical axis. Use a cool drafting-paper surface, ink-blue axis rules and restrained brick emphasis for the single worst covered reference token. Three aligned horizontal time lanes are the central representation; they expose coverage loss immediately without pretending to replay human motion. Dense token metadata and exact selection lists live behind disclosures.
+
+The first screen states477/480 overbudgetcontexts improved against temporal quantiles, alongside the authored-domain and no-classifier caveats. Default post-hoc context91 supplies a small actual cap example. The inspector compares four policies, changes physical-axis column permutation, selects a saved token, shows its native32-point waveform, links to its closest retained center on the same axis and exports the complete saved window/context. Playback walks saved tokens with explicit stop/reduced-motion gating, never inference. Atlas and source views provide progressive disclosure.
+
+Native JSON/CSV must match saved records, source identifiers and selection state. Every shard verified bySHA256, request tickets guard stale loads, error/retry paths explicit. Desktop/phone/keyboard/contrast/zoom/reducedmotion/manual limitations require actual QA before publication. No public development editor or tool credit: these do not help the research-inspection workflow. Use plain source attribution, professional research names and MIT notices.
