@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-08T09:02:06.528923+00:00",
+  "stage": "prospective_before_any_evaluation_extraction_or_scoring",
+  "protocol_sha256": "c00d4ef738c90f7d062b32568c4add935746c428a0b75b889ab1271be3576535",
+  "cohort_sha256": "626e3a9f32493f109a4a1c7689137dc76c9fdb037527e67de8e1fd3e9ae55821",
+  "paper_sha256": "8787feca5249a2d268ebb5aaff0852f14a72a60f7998ac02c6018e9ffe08c6c0",
+  "upstream_commit": "41979e6c36decbd794e8e79550d98796efc47bdc",
+  "upstream_preprocessing_sha256": "9f7c6b8b7f0550a5d30a7b1038a9c565bbd3a264913acc8fd6c6d233525d729d",
+  "windows": 256,
+  "contexts": 1536
+}
